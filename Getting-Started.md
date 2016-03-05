@@ -1,0 +1,2 @@
+# Getting neon2d
+To get started, download a zip of the whole repository. From there, open the solution in Visual Studio 2015 and build _neon2d_ (_n2d_ is a demo project). Or, use the DLL already in _neon2d_'s _/bin_ folder. Once you have the build, create a new project (we recommend a _Console Application_) and add a custom reference to _neon2d.dll_. You are now ready to work with neon2d! Continue on to the next section "_Creating a Window_"## 
