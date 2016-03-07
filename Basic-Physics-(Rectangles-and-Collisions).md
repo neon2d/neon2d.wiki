@@ -15,10 +15,10 @@ And another one, that fits inside _rectangle1_:
 Rect rectangle2 = new Rect(10, 10, 50, 50); //fits within rectangle 1
 ```
 Done! Two rectangles are now set up, but how to we know if they're colliding? We can use _intersecting(Rect other)_ within our first _Rect_ (_rectangle1_).
-# .intersecting(Rect other)
-All the actual collisions stuff happens within _.intersecting_. We can use this in an if statement as a _boolean_:
+# .intersects(Rect other)
+All the actual collisions stuff happens within _.intersects_. We can use this in an if statement as a _boolean_:
 ```
-if(rectangle1.intersecting(rectangle2))
+if(rectangle1.intersects(rectangle2))
 {
   //the rectangles are colliding!
   colliding = true;
