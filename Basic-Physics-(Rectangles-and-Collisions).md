@@ -14,7 +14,7 @@ And another one, that fits inside _rectangle1_:
 ```
 Rect rectangle2 = new Rect(10, 10, 50, 50); //fits within rectangle 1
 ```
-Done! Two rectangles are now set up, but how to we know if they're colliding? We can use _intersecting(Rect other)_ within our first _Rect_ (_rectangle1_).
+Done! Two rectangles are now set up, but how to we know if they're colliding? We can use _intersects(Rect other)_ within our first _Rect_ (_rectangle1_).
 # .intersects(Rect other)
 All the actual collisions stuff happens within _.intersects_. We can use this in an if statement as a _boolean_:
 ```
