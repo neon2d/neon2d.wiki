@@ -1,3 +1,7 @@
+# neon2d's Vectors
+Currently neon2d's vectors are very limited - not every function is supported.
+For example, currently, there is no build in function for normalizing or calculated the dot product,
+or bigger than/smaller than operations etc... 
 # neon2d.Math
 The vectors are accessed by the _neon2d.Math_ namespace (`using neon2d.Math`)
 
