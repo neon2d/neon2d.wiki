@@ -21,11 +21,12 @@ This will create a vector with an X component of 10 and a Y component of 20.
 # Operators
 Currently the only operations that can be performed on _Vector2i_ are _+, -, * and /,
 and these can be access through the methods,
-`Vector2i.add(Vector2i other);`
-`Vector2i.subtract(Vector2i other);`
-`Vector2i.multiply(Vector2i other);`
-`Vector2i.divide(Vector2i other);`
-
+```
+Vector2i.add(Vector2i other);
+Vector2i.subtract(Vector2i other);
+Vector2i.multiply(Vector2i other);
+Vector2i.divide(Vector2i other);
+```
 For example in order to add two _Vector2i_ objects, the code would be
 ```
 Vector2i vectorOne = new Vector2i([X], [Y]);
