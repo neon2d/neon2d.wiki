@@ -6,13 +6,13 @@ Rendering images in neon2d can be done one of two ways: through a _Prop_ or thro
 
 # Creating the Bitmap
 The first step to rendering a _Prop_ is the _Bitmap_. For this, you're going to need to reference _System.Drawing_ and then add `using System.Drawing` at the top right where you imported _neon2d_. This will allow you to use Bitmaps and to set the colors of various things in later tutorials. We're going to be spending the rest of our time in _updatevoid_, so jump down there now and create a _Bitmap_ with an image saved on your computer.
-```
+```c#
 Bitmap myimage = new Bitmap(@"C:/path/to/image/file/theimage.png");
 ```
 There you go, your _Bitmap_ has been created and is ready to be used.
 # Rendering the Actual Prop
 All we have left is another two lines. This will create the prop at a certain location on screen and will render it.
-```
+```c#
 Prop myprop = new Prop(myimage, 150, 150);
 myscene.render(myprop);
 ```
