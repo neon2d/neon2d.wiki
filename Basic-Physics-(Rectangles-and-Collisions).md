@@ -15,18 +15,31 @@ And another one, that fits inside _rectangle1_:
 Rect rectangle2 = new Rect(10, 10, 50, 50); //fits within rectangle 1
 ```
 Done! Two rectangles are now set up, but how to we know if they're colliding? We can use _intersects(Rect other)_ within our first _Rect_ (_rectangle1_).
-# .intersects(Rect other)
+## .intersects(Rect other)
 All the actual collisions stuff happens within _.intersects_. We can use this in an if statement as a _boolean_:
 ```
 if(rectangle1.intersects(rectangle2))
 {
-  //the rectangles are colliding!
+  // The rectangles are colliding!
   colliding = true;
 }
 else
 {
-  //the rectangles are not colliding
+  // The rectangles are not colliding
   colliding = false
 }
 ```
 As seen above, bool values set while colliding should be unset when not colliding to prevent the same thing from triggering over and over.
+## .intersects(Vector2x other)
+This method checks if a 2D vector is inside of the rect.
+This method works the same for _Vector2i_ s and _Vector2f_ s.
+In order to see if our vector is inside the rect we use Rectangle.intersects(Vector2x other).
+For example:
+```
+Rect rectangle = new Rect(0, 0, 100, 100);
+Vector2i point = new Vector2i(50, 50);
+if(rectangle.intersects(point))
+{
+  // The point is in the rectangle!
+}
+```
