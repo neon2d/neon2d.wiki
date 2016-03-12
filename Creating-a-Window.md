@@ -4,11 +4,11 @@ __Feel free to replace the names and values in the code snippets with whatever y
 To get a window up and running with neon2d all you need to do is inherit the _BasicGame_ class.
 This class provides a set of virtual functions which should be overloaded.
 These functions are
-```
+```c#
 BasicGame.OnUpdate()
 ```
 and
-```
+```c#
 BasicGame.OnStart()
 ```
 `OnUpdate()` is run every frame and `OnStart()` is executed once - when the window is loaded.
@@ -16,7 +16,7 @@ BasicGame.OnStart()
 ## Making a window appear
 As stated above, all you need to do to get a window up and running is inherit the _BasicGame_ class.
 For example:
-```
+```c#
 using neon2d;
 
 class Demo : BasicGame
@@ -38,12 +38,12 @@ class Demo : BasicGame
 ```
 
 Here we provide our width, height and title directly to the base constructor.
-```
+```c#
 base(width, height, title, [optional] fullscreen)
 ```
 
 Finally, for our window to appear, we need to create a new instance of _Demo_ within our main method/entry point.
-```
+```c#
 public static void Main(string [] args)
 {
         Demo demo = new Demo();
