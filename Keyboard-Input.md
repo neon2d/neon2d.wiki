@@ -5,7 +5,7 @@ There are two kinds of input in neon2d, both handled by your _Scene_: keyboard a
 Keyboard input works a little bit differently in neon than in other tools (Java's _JFrame_'s jump to mind). While we have key down and key up readers, anything triggered through a key down must be stopped through a key up, or else it'll just keep going. Don't worry, you can trigger anything this way as well. Lets set up a new _boolean_ at the top of our file called _movingUp_: `public bool movingUp = false`. Now we can jump to _OnUpdate_ from the _Window_ tutorial where all the action happens.
 # Reading input
 To read the keyboard input, we can use two functions, both in the _Scene_ class. This is where its helpful to have _System.Windows.Forms_ so we can use the _Keys_ class. Within _OnUpdate_ (I recommend placing it above your rendering), lets add the following:
-```
+```c#
 if(myscene.readKeyDown(Keys.Up)
 {
   //up key is pressed
@@ -13,7 +13,7 @@ if(myscene.readKeyDown(Keys.Up)
 }
 ```
 Well, the key down is done, now for the release:
-```
+```c#
 if(myscene.keyUp())
 {
   //key was released
@@ -24,7 +24,7 @@ Perfect! The variable will be _true_ when the up key is down, and _false_ when i
 # Applying input
 __NOTE: This part is optional__
 So now we've set a variable based on input, but we can take this one step farther. Below all of our input code, lets add the following:
-```
+```c#
 if(movingUp)
 {
   Console.WriteLine("Gooooing up!"); //this prints the text to the console window
