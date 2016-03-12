@@ -1,7 +1,7 @@
 __This tutorial assumes you are using a *Console Application*__
 __Feel free to replace the names and values in the code snippets with whatever you please__
 # Getting started
-To get a window up and running with neon2d all you need to do is inherit the `BasicGame` class.
+To get a window up and running with neon2d all you need to do is inherit the _BasicGame_ class.
 This class provides a set of virtual functions which should be overloaded.
 These functions are
 ```
@@ -14,10 +14,11 @@ BasicGame.OnStart()
 `OnUpdate()` is run every frame and `OnStart()` is executed once - when the window is loaded.
 
 ## Making a window appear
-As stated above, all you need to do to get a window up and running is inherit the BasicGame class.
-For example
-using neon2d;
+As stated above, all you need to do to get a window up and running is inherit the _BasicGame_ class.
+For example:
 ```
+using neon2d;
+
 class Demo : BasicGame
 {
         public Demo()
@@ -41,7 +42,7 @@ Here we provide our width, height and title directly to the base constructor.
 base(width, height, title, [optional] fullscreen)
 ```
 
-Finally, for our window to appear, we need to create a new instance of Demo() within our main method/entry point.
+Finally, for our window to appear, we need to create a new instance of _Demo_ within our main method/entry point.
 ```
 public static void Main(string [] args)
 {
@@ -49,6 +50,6 @@ public static void Main(string [] args)
 }
 ```
 
-Now our window is all set up for input and rendering!
+Now our window is all set up for _input_ and _rendering_!
 To start rendering, move on to "Rendering Basics".
 To start getting input, move on to "Keyboard Input".
