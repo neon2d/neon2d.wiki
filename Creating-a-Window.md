@@ -1,33 +1,54 @@
 __This tutorial assumes you are using a *Console Application*__
 __Feel free to replace the names and values in the code snippets with whatever you please__
-# The Window class
-The _Window_ class is primarily powered by a _Form_ (_System.Windows.Forms_). All of the _Form_'s properties, events, etc. are handled automatically by neon, but if you wish to modify the _Window_ further, add a reference to _System.Windows.Forms_ in your project. The form is _Window.gamewindow_.
+# Getting started
+To get a window up and running with neon2d all you need to do is inherit the `BasicGame` class.
+This class provides a set of virtual functions which should be overloaded.
+These functions are
+```
+BasicGame.OnUpdate()
+```
+and
+```
+BasicGame.OnStart()
+```
+`OnUpdate()` is run every frame and `OnStart()` is executed once - when the window is loaded.
 
-# Creating a _Game_
-Before you use a window, you have to set up a _Game_ for it to run under and a _Scene_ to render onto it. Open your _Program.cs_ file and add the following code right above the entrypoint.
+## Making a window appear
+As stated above, all you need to do to get a window up and running is inherit the BasicGame class.
+For example
+using neon2d;
 ```
-public static Window mywindow;
-public static Scene myscene;
-```
-__NOTE: These variables are static so we can use them within the entrypoint.__
-
-Now we can use our _Window_ and _Scene_ to render things! Within your entrypoint (or somewhere else loaded on startup), create the classes like so:
-```
-mywindow = new Window(800, 600, "Window Title!");
-myscene = new Scene(mywindow);
-```
-We're almost there! The next step is to create our _Game_ class, which manages all the updating, rendering, etc. behind the scenes. Lets define it and start it running like so. You'll also need to set up a _void_ to call when updating.
-```
-Game mygame = new Game(mywindow, myscene, new Action(updatevoid);
-mygame.runGame(); //any code after runGame will not trigger until the window is closed, so watch out!
-```
-Now we're going to create _updatevoid_:
-```
-public static void updatevoid()
+class Demo : BasicGame
 {
-//this code triggers whenever the window refreshes
-//all your rendering & input goes here
+        public Demo()
+                : base(800, 600, "The title of this awesome window!")
+        { }
+
+        public override void OnStart()
+        {
+                 // The Program has started!
+        }
+
+        public overide void OnUpdate()
+        {
+                // This is called every frame!
+        }
 }
 ```
-Now we can save our work and run the game - the result should be a console window, followed shortly by a black _Form_.
-To start rendering, move on to "Rendering Basics"
+
+Here we provide our width, height and title directly to the base constructor.
+```
+base(width, height, title, [optional] fullscreen)
+```
+
+Finally, for our window to appear, we need to create a new instance of Demo() within our main method/entry point.
+```
+public static void Main(string [] args)
+{
+        Demo demo = new Demo();
+}
+```
+
+Now our window is all set up for input and rendering!
+To start rendering, move on to "Rendering Basics".
+To start getting input, move on to "Keyboard Input".
