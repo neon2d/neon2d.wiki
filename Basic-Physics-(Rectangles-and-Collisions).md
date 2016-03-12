@@ -33,7 +33,7 @@ As seen above, bool values set while colliding should be unset when not collidin
 ## .intersects(Vector2x other)
 This method checks if a 2D vector is inside of the rect.
 This method works the same for _Vector2i_ s and _Vector2f_ s.
-In order to see if our vector is inside the rect we use Rectangle.intersects(Vector2x other).
+In order to see if our vector is inside the rect we use _Rectangle.intersects(Vector2x other)_.
 For example:
 ```
 Rect rectangle = new Rect(0, 0, 100, 100);
