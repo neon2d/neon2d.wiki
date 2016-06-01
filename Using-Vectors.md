@@ -19,7 +19,7 @@ Vector2i vector = new Vector2i(10, 20);
 This will create a vector with an X component of 10 and a Y component of 20.
 
 # Operators
-Currently the only operations that can be performed on _Vector2i_ are _+, -, * and /,
+Currently the only operations that can be performed on _Vector2i_ are +, -, * and /,
 and these can be access through the methods,
 ```c#
 Vector2i.add(Vector2i other);
